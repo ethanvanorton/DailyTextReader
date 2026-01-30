@@ -1,0 +1,2 @@
+# DailyTextReader
+DailyTextReader Support Page
